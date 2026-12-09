@@ -1,5 +1,11 @@
 # Windows 11 Web OS
 
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Windows-11-Web-OS/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS/"><img src="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Windows-11-Web-OS?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 An interactive, responsive, and full-featured replica of the Windows 11 desktop experience running right in your web browser. Built with **React 18**, **Redux**, **Vite**, **Sass (SCSS)**, and **TailwindCSS**.
 
 Developed and maintained by **[Arafath Rahman](https://github.com/smartworldarafath)**.
@@ -8,7 +14,6 @@ Developed and maintained by **[Arafath Rahman](https://github.com/smartworldaraf
 **Live Web OS URL**: [https://smartworldarafath.github.io/Windows-11-Web-OS/](https://smartworldarafath.github.io/Windows-11-Web-OS/)
 
 ---
-
 
 <div align="center">
 
@@ -38,13 +43,6 @@ Developed and maintained by **[Arafath Rahman](https://github.com/smartworldaraf
 </p>
 
 </div>
-
-
-<p align="center">
-  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Windows-11-Web-OS/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
-  <a href="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS/"><img src="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
-  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Windows-11-Web-OS?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
-</p>
 
 ## 📸 Screenshots & Preview
 
@@ -166,7 +164,6 @@ This project is open source and available under the [CC0-1.0 License](LICENSE).
 ## ⚠️ Disclaimer
 
 This project is an open-source web simulation created for educational and experimental purposes. It is not affiliated with, sponsored by, or endorsed by Microsoft Corporation. Windows and related trademarks are properties of Microsoft Corporation.
-
 
 ---
 
