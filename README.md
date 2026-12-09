@@ -39,6 +39,13 @@ Developed and maintained by **[Arafath Rahman](https://github.com/smartworldaraf
 
 </div>
 
+
+<p align="center">
+  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/releases"><img src="https://img.shields.io/github/downloads/smartworldarafath/Windows-11-Web-OS/total?style=for-the-badge&logo=github&color=0ea5e9&label=Downloads" alt="Total Downloads" /></a>
+  <a href="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS/"><img src="https://hits.sh/github.com/smartworldarafath/Windows-11-Web-OS.svg?style=for-the-badge&label=Visits&color=8b5cf6" alt="Total Visits" /></a>
+  <a href="https://github.com/smartworldarafath/Windows-11-Web-OS/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Windows-11-Web-OS?style=for-the-badge&logo=github&color=10b981&label=Watching" alt="Watching" /></a>
+</p>
+
 ## 📸 Screenshots & Preview
 
 ![Windows 11 Web OS Home](./public/img/home.jpg)
